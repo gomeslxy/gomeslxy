@@ -1,127 +1,142 @@
 <div align="center">
 
-<!-- HEADER MATRIX VFX - LINHAS CAINDO -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=300&section=header&text=LUCAS%20GOMES&fontSize=80&animation=fadeIn&fontColor=00FF41&desc=FULL-STACK%20ARCHITECT%20//%20FUTURE%20SAAS%20FOUNDER&descSize=20&descAlignY=60&reversal=false" width="100%" />
-
-<!-- EFEITO MATRIX SEPARADO SE POSSÍVEL -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=00FF41&height=20&section=header" width="100%" />
+<img src="./assets/header.svg" alt="Lucas Gomes — Desenvolvedor Full-Stack" width="100%" />
 
 <br/>
 
-<!-- EFEITO DE DIGITAÇÃO HACKER -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=28&duration=2000&pause=500&color=00FF41&center=true&vCenter=true&width=600&lines=ARQUITETO+FULL-STACK;FUTURO+FOUNDER+DE+SAAS;CONSTRUINDO+O+FUTURO;DOMINANDO+O+SISTEMA.)](https://git.io/typing-svg)
-
-<br/>
-
-<!-- BOTÕES SOCIAIS VERDE NEON -->
-<a href="https://www.linkedin.com/in/lucas-gomes-amaral-8b058b391/">
-  <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=000000" />
-</a>
-<a href="mailto:la181009@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=000000" />
-</a>
-<a href="https://github.com/gomeslxy/portfolio-lucas">
-  <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=00FF41&labelColor=000000" />
-</a>
+[![Portfólio](https://img.shields.io/badge/Portfólio-lucasgomes--dev.vercel.app-0d1117?style=for-the-badge&logo=vercel&logoColor=3fb950)](https://lucasgomes-dev.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucas_Gomes-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://www.linkedin.com/in/lucas-gomes-amaral-8b058b391/)
+[![E-mail](https://img.shields.io/badge/E--mail-la181009@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950)](mailto:la181009@gmail.com)
 
 </div>
 
 <br/>
 
----
+Desenvolvo do **front-end ao banco de dados**, com foco em tempo real, segurança e integrações com IA. Aprendo construindo: cada repositório aqui nasceu de um problema real.
 
-## 👤 Sobre Mim
+<table>
+  <tr>
+    <td width="33%" valign="top">🎓 <b>Formação</b><br/><sub>2º ano do ensino médio · conclusão em 2027</sub></td>
+    <td width="33%" valign="top">📜 <b>Certificados</b><br/><sub>SENAI: JavaScript (60h) e Marketing Digital com IA (30h) · Excel Profissional (28h)</sub></td>
+    <td width="33%" valign="top">🌎 <b>Idiomas</b><br/><sub>Português nativo · Inglês fluente (Callan Stage 10 · B2)</sub></td>
+  </tr>
+</table>
 
-Sou **Lucas Gomes**, um desenvolvedor de **16 anos** focado em projetar sistemas de alto desempenho. Atualmente no 2º ano do ensino médio e estudando JavaScript no SENAI, busco a intersecção entre **tecnologia de ponta** e **negócios escaláveis**.
+<br/>
 
-- 🎯 **Missão:** Transformar ideias complexas em SaaS lucrativos.
-- 🛠️ **Metodologia:** Aprendizado prático através de desafios reais e arquitetura Full-Stack.
-- 🗣️ **Idioma:** Inglês Fluente.
+## Em números
 
----
+<!-- STATS:START -->
+<p align="center">
+  <img src="./assets/profile-stats.svg" alt="Estatísticas do GitHub" width="100%" />
+</p>
+<p align="center"><sub>380 commits autorais em 9 repositórios públicos · 1 PR open source mergeado · atualizado em 12/12/2026</sub></p>
+<!-- STATS:END -->
 
-## 🚀 Habilidades Técnicas
+<br/>
 
-<div align="center">
+## Stack
 
-| Categoria | Stack Overdrive |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,nextjs,react,tailwind,threejs,vite&theme=dark" alt="Linguagens e frontend" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,redis,vitest,githubactions,vercel,obsidian&theme=dark" alt="Backend e ferramentas" />
+</p>
+
+| | |
 | :--- | :--- |
-| **Lógica e Frontend** | ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=00FF41) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=00FF41) ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=00FF41) |
-| **Backend e Infra** | ![Supabase](https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=00FF41) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=00FF41) ![Redis](https://img.shields.io/badge/Redis-000000?style=for-the-badge&logo=redis&logoColor=00FF41) |
-| **Ferramentas** | ![Stripe](https://img.shields.io/badge/Stripe-000000?style=for-the-badge&logo=stripe&logoColor=00FF41) ![Framer](https://img.shields.io/badge/Framer-000000?style=for-the-badge&logo=framer&logoColor=00FF41) ![Tailwind](https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=00FF41) |
-
-</div>
-
----
-
-## 🛠️ Projetos Ativos
-
-<div align="center">
-
-### 🔥 [bonds-agence](https://github.com/gomeslxy/bonds-agence)
-**E-commerce Full-Stack de Streetwear**
-> Arquitetura Next.js 14 com sincronização em tempo real e foco em performance.
-
-`Next.js 14` · `TypeScript` · `Supabase` · `Stripe` · `Redis`
+| **Dados** | PostgreSQL com RLS · pgvector (HNSW) · pg_cron · Supabase Realtime e Auth · Upstash Redis e QStash |
+| **IA** | Groq · Gemini · Cerebras · SambaNova · Whisper · RAG com fallback entre provedores |
+| **Integrações** | WhatsApp Cloud API · Meta Webhooks · Google Calendar e Gmail · Stripe · PIX · Resend · Telegram |
+| **Motion** | Framer Motion · GSAP · Lenis · React Three Fiber |
 
 <br/>
 
-### 🤖 [gomes-bot-v2](https://github.com/gomeslxy/gomes-bot-v2)
-**Automação Inteligente**
-> Bot focado em integração de APIs e automação de processos complexos.
+## Projetos em destaque
 
-`Node.js` · `JavaScript` · `API Integrations`
-
-<br/>
-
-### 🌐 [portfolio-lucas](https://github.com/gomeslxy/portfolio-lucas)
-**Web Portfolio**
-> Apresentação profissional de trajetória e projetos.
-
-`HTML` · `CSS` · `JavaScript`
-
-</div>
-
----
-
-## 📊 Análise de Performance
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=gomeslxy&show_icons=true&theme=transparent&include_all_commits=true&count_private=true&hide_border=true&title_color=00FF41&icon_color=00FF41&text_color=00FF41" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gomeslxy&layout=compact&theme=transparent&hide_border=true&title_color=00FF41&text_color=00FF41" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gomeslxy&theme=transparent&hide_border=true&background=00000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideNums=00FF41&sideLabels=00FF41&dates=00FF41" />
-
-</div>
-
----
-
-## 📩 Conecte-se ao Sistema
-
-<div align="center">
-
-```text
-> STATUS: DISPONÍVEL PARA COLABORAÇÃO
-```
-
-<a href="https://www.linkedin.com/in/lucas-gomes-amaral-8b058b391/">
-  <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=000000" />
-</a>
-<a href="mailto:la181009@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=000000" />
-</a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/gomeslxy/Agendra">Agendra</a></h3>
+      <img src="https://img.shields.io/badge/projeto_de_estudo-em_desenvolvimento-3fb950?style=flat-square" alt="status" />
+      <img src="https://img.shields.io/github/last-commit/gomeslxy/Agendra?style=flat-square&color=30363d&label=último%20commit" alt="último commit" />
+      <p>SaaS multi-tenant em que a IA responde, qualifica e agenda leads pelo WhatsApp e pelo Instagram.</p>
+      <ul>
+        <li>Isolamento por empresa com <b>RLS</b> no PostgreSQL</li>
+        <li>IA com <b>4 provedores</b> e circuit breaker</li>
+        <li>Locks no Redis contra agendamento duplo</li>
+        <li><b>332 commits</b> · 83 migrations · 44 arquivos de teste · CI</li>
+      </ul>
+      <sub><code>Next.js 16</code> <code>Supabase</code> <code>pgvector</code> <code>Redis</code> <code>Stripe</code></sub>
+      <br/><br/>
+      <a href="https://www.agendra.site">agendra.site ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/gomeslxy/bonds-agence">Bonds Agence</a></h3>
+      <img src="https://img.shields.io/badge/status-finalizado-3fb950?style=flat-square" alt="status" />
+      <p>E-commerce full-stack de streetwear, com loja, checkout e painel administrativo.</p>
+      <ul>
+        <li>Checkout e webhooks com <b>Stripe</b>, cupons e CEP</li>
+        <li>Estoque em <b>tempo real</b> com baixa atômica em SQL</li>
+        <li>Rate limiting com Redis e Auth PKCE com SSR</li>
+        <li>E-mails transacionais com Resend</li>
+      </ul>
+      <sub><code>Next.js 16</code> <code>Supabase</code> <code>Stripe</code> <code>Upstash</code> <code>Zustand</code></sub>
+      <br/><br/>
+      <a href="https://bonds-agence.vercel.app">bonds-agence.vercel.app ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Open source · <a href="https://github.com/Ayoub-Yone/Lucent-Obsidian/pull/42">Lucent Obsidian #42</a></h3>
+      <img src="https://img.shields.io/badge/PR-merged-3fb950?style=flat-square&logo=github" alt="merged" />
+      <img src="https://img.shields.io/badge/Rust-wgpu_·_Win32_·_DX12-30363d?style=flat-square&logo=rust" alt="rust" />
+      <p>O Lucent Obsidian é uma barra de tarefas em Rust que substitui a do Windows. No Windows 10 com GPU AMD e dois monitores, ele fechava sem abrir janela e travava o DWM. Rastreei a causa até um <code>dxcompiler.dll</code> incompatível carregado pelo <code>PATH</code>, forcei o compilador FXC nativo, unifiquei a <code>wgpu::Instance</code> entre os monitores e corrigi os caminhos de log. <b>8 arquivos em 3 crates · +179 / −35 linhas.</b></p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-![Visitor Count](https://komarev.com/ghpvc/?username=gomeslxy&style=flat-square&color=00FF41&label=ACCESS_GRANTED)
+## Outros projetos
 
-</div>
+| Projeto | Em uma linha | Status |
+| :--- | :--- | :---: |
+| [**lucasgomes.dev**](https://github.com/gomeslxy/lucasgomes.dev) | Portfólio atual com estudos de caso · Next.js 15 e Motion | [no ar ↗](https://lucasgomes-dev.vercel.app) |
+| [**carol-convite**](https://github.com/gomeslxy/carol-convite) | Convite interativo de 18 anos com RSVP pelo WhatsApp | [no ar ↗](https://www.convitecarol.site) |
+| **valentines-carol** <sub>(repo privado)</sub> | Presente digital com player e letra sincronizada · GSAP | [no ar ↗](https://valentines-carol.vercel.app) |
+| [**portfolio-gomes**](https://github.com/gomeslxy/portfolio-gomes) | Portfólio 3D em WebGL · React Three Fiber | [no ar ↗](https://portfolio-gomes.vercel.app) |
+| [**gomes-bot-v2**](https://github.com/gomeslxy/gomes-bot-v2) | Assistente no Telegram com IA, Gmail, Agenda, Spotify e controle do PC | local · ainda não publicado |
+| **obsidian-brain** <sub>(repo privado)</sub> | Segundo cérebro (PARA) que serve de contexto para agentes de IA | em uso |
+| [**portfolio-lucas**](https://github.com/gomeslxy/portfolio-lucas) | Meu primeiro portfólio, guardado como registro da evolução | arquivado |
 
----
+<br/>
+
+## Agora
+
+- **Agendra:** estabilidade da IA, latência e cobertura de testes.
+- **Rust e sistemas no Windows:** wgpu, Win32 e DWM.
+- **Primeira oportunidade:** procurando entrar em um time de desenvolvimento (presencial, híbrido ou remoto).
+
+<details>
+<summary><b>Trajetória em 2026</b></summary>
+<br/>
+
+| Quando | Marco |
+| :--- | :--- |
+| Abr | Primeiro portfólio em React · primeiras versões da Bonds Agence |
+| Mai | Bonds Agence publicada · início do Agendra · Excel Profissional |
+| Jun | JavaScript no SENAI · IA multi-provedor, WhatsApp e Instagram no Agendra |
+| Jul–Ago | Inglês Callan Stage 10 (B2) · Marketing Digital com IA no SENAI |
+| Nov | lucasgomes.dev · convite interativo · reestruturação do Agendra |
+| Dez | Primeiro PR open source mergeado, em Rust |
+
+</details>
+
+<br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=00FF41&height=10&section=footer" width="100%" />
+  <img src="https://img.shields.io/github/followers/gomeslxy?style=flat-square&color=0d1117&labelColor=0d1117&label=seguidores&logo=github" alt="seguidores" />
+  <br/>
+  <sub>Indaiatuba, SP · estatísticas atualizadas automaticamente via GitHub Actions</sub>
 </div>
