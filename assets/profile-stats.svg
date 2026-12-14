@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-label="Estatísticas do GitHub de gomeslxy">
-  <!-- data-hash:24aa78d92de9 -->
+  <!-- data-hash:0ed2fb462372 -->
   <defs>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
@@ -17,7 +17,7 @@
     <g transform="translate(0 0)">
       <rect x="0.5" y="0.5" width="283" height="119" rx="12" fill="#0d1117" stroke="#30363d" stroke-opacity="1"/>
       <rect x="24" y="22" width="28" height="3" rx="1.5" fill="#3fb950"/>
-      <text x="24" y="74" class="sans num">380</text>
+      <text x="24" y="74" class="sans num">381</text>
       <text x="24" y="100" class="sans lbl">commits autorais</text>
     </g>
   
@@ -31,7 +31,7 @@
     <g transform="translate(610 0)">
       <rect x="0.5" y="0.5" width="283" height="119" rx="12" fill="#0d1117" stroke="#30363d" stroke-opacity="1"/>
       <rect x="24" y="22" width="28" height="3" rx="1.5" fill="#3fb950"/>
-      <text x="24" y="74" class="sans num">479</text>
+      <text x="24" y="74" class="sans num">483</text>
       <text x="24" y="100" class="sans lbl">contribuições no último ano</text>
     </g>
   
@@ -65,5 +65,5 @@
   </g>
 
   <text x="0" y="324" class="mono" font-size="12" fill="#484f58">último push: Agendra</text>
-  <text x="1200" y="324" text-anchor="end" class="mono" font-size="12" fill="#484f58">gerado via GitHub Actions · atualizado em 12/12/2026</text>
+  <text x="1200" y="324" text-anchor="end" class="mono" font-size="12" fill="#484f58">gerado via GitHub Actions · atualizado em 13/12/2026</text>
 </svg>
