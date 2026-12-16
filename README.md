@@ -30,7 +30,7 @@ Desenvolvo do **front-end ao banco de dados**, com foco em tempo real, seguranç
 <p align="center">
   <img src="./assets/profile-stats.svg" alt="Estatísticas do GitHub" width="100%" />
 </p>
-<p align="center"><sub>381 commits autorais em 9 repositórios públicos · 1 PR open source mergeado · atualizado em 13/12/2026</sub></p>
+<p align="center"><sub>381 commits autorais em 9 repositórios públicos · 4 PR open source mergeado · atualizado em 16/12/2026</sub></p>
 <!-- STATS:END -->
 
 <br/>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-label="Estatísticas do GitHub de gomeslxy">
-  <!-- data-hash:0ed2fb462372 -->
+  <!-- data-hash:605b2f408164 -->
   <defs>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
@@ -31,14 +31,14 @@
     <g transform="translate(610 0)">
       <rect x="0.5" y="0.5" width="283" height="119" rx="12" fill="#0d1117" stroke="#30363d" stroke-opacity="1"/>
       <rect x="24" y="22" width="28" height="3" rx="1.5" fill="#3fb950"/>
-      <text x="24" y="74" class="sans num">483</text>
+      <text x="24" y="74" class="sans num">486</text>
       <text x="24" y="100" class="sans lbl">contribuições no último ano</text>
     </g>
   
     <g transform="translate(915 0)">
       <rect x="0.5" y="0.5" width="283" height="119" rx="12" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.7"/>
       <rect x="24" y="22" width="28" height="3" rx="1.5" fill="#3fb950"/>
-      <text x="24" y="74" class="sans num">1</text>
+      <text x="24" y="74" class="sans num">4</text>
       <text x="24" y="100" class="sans lbl">PR open source mergeado</text>
     </g>
 
@@ -58,12 +58,12 @@
   <g transform="translate(810 140)">
     <rect x="0.5" y="0.5" width="389" height="159" rx="12" fill="#0d1117" stroke="#30363d"/>
     <text x="28" y="40" class="sans ttl">OPEN SOURCE</text>
-    <text x="28" y="80" class="sans" font-size="22" font-weight="600" fill="#e6edf3">Lucent-Obsidian #42</text>
+    <text x="28" y="80" class="sans" font-size="22" font-weight="600" fill="#e6edf3">Lucent-Obsidian #130</text>
     <text x="28" y="106" class="sans lbl">Ayoub-Yone</text>
     <rect x="28" y="120" width="86" height="24" rx="12" fill="#3fb950" fill-opacity="0.15" stroke="#3fb950" stroke-opacity="0.5"/>
     <text x="71" y="137" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#3fb950">merged</text>
   </g>
 
   <text x="0" y="324" class="mono" font-size="12" fill="#484f58">último push: Agendra</text>
-  <text x="1200" y="324" text-anchor="end" class="mono" font-size="12" fill="#484f58">gerado via GitHub Actions · atualizado em 13/12/2026</text>
+  <text x="1200" y="324" text-anchor="end" class="mono" font-size="12" fill="#484f58">gerado via GitHub Actions · atualizado em 16/12/2026</text>
 </svg>
